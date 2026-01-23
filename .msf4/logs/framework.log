@@ -1,0 +1,50 @@
+[01/20/2026 05:36:42] [e(0)] core: Failed to connect to the database: No database YAML file
+[01/20/2026 05:37:44] [e(0)] core: Dependency for windows/x64/encrypted_shell_reverse_tcp is not supported
+[01/20/2026 05:37:45] [e(0)] core: Dependency for windows/encrypted_shell_reverse_tcp is not supported
+[01/20/2026 05:37:58] [e(0)] core: Dependency for windows/x64/encrypted_reverse_tcp is not supported
+[01/20/2026 05:38:06] [e(0)] core: Dependency for windows/encrypted_reverse_tcp is not supported
+[01/20/2026 05:38:18] [e(0)] core: Failed to open history file: /root/.msf4/history with error: No such file or directory @ rb_sysopen - /root/.msf4/history
+[01/20/2026 05:50:40] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/20/2026 05:50:40] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/20/2026 05:50:40] [e(0)] core: Msf::OptionValidateError : One or more options failed to validate: LHOST.
+/opt/metasploit-framework/embedded/framework/lib/msf/core/option_container.rb:258:in 'Msf::OptionContainer#validate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/module/options.rb:21:in 'Msf::Module::Options#validate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/encoded_payload.rb:63:in 'Msf::EncodedPayload#generate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/encoded_payload.rb:24:in 'Msf::EncodedPayload.create'
+/opt/metasploit-framework/embedded/framework/lib/msf/base/simple/payload.rb:52:in 'Msf::Simple::Payload.generate_simple'
+/opt/metasploit-framework/embedded/framework/lib/msf/base/simple/payload.rb:139:in 'Msf::Simple::Payload#generate_simple'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/payload_generator.rb:478:in 'Msf::PayloadGenerator#generate_raw_payload'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/payload_generator.rb:422:in 'Msf::PayloadGenerator#generate_payload'
+/opt/metasploit-framework/bin/../embedded/framework/msfvenom:477:in '<main>'
+[01/20/2026 05:52:26] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/20/2026 05:52:26] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/20/2026 05:52:26] [e(0)] core: Msf::OptionValidateError : One or more options failed to validate: LHOST.
+/opt/metasploit-framework/embedded/framework/lib/msf/core/option_container.rb:258:in 'Msf::OptionContainer#validate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/module/options.rb:21:in 'Msf::Module::Options#validate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/encoded_payload.rb:63:in 'Msf::EncodedPayload#generate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/encoded_payload.rb:24:in 'Msf::EncodedPayload.create'
+/opt/metasploit-framework/embedded/framework/lib/msf/base/simple/payload.rb:52:in 'Msf::Simple::Payload.generate_simple'
+/opt/metasploit-framework/embedded/framework/lib/msf/base/simple/payload.rb:139:in 'Msf::Simple::Payload#generate_simple'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/payload_generator.rb:478:in 'Msf::PayloadGenerator#generate_raw_payload'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/payload_generator.rb:422:in 'Msf::PayloadGenerator#generate_payload'
+/opt/metasploit-framework/bin/../embedded/framework/msfvenom:477:in '<main>'
+[01/20/2026 05:53:35] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/20/2026 05:53:35] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/20/2026 05:53:35] [e(0)] core: Msf::OptionValidateError : One or more options failed to validate: LHOST.
+/opt/metasploit-framework/embedded/framework/lib/msf/core/option_container.rb:258:in 'Msf::OptionContainer#validate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/module/options.rb:21:in 'Msf::Module::Options#validate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/encoded_payload.rb:63:in 'Msf::EncodedPayload#generate'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/encoded_payload.rb:24:in 'Msf::EncodedPayload.create'
+/opt/metasploit-framework/embedded/framework/lib/msf/base/simple/payload.rb:52:in 'Msf::Simple::Payload.generate_simple'
+/opt/metasploit-framework/embedded/framework/lib/msf/base/simple/payload.rb:139:in 'Msf::Simple::Payload#generate_simple'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/payload_generator.rb:478:in 'Msf::PayloadGenerator#generate_raw_payload'
+/opt/metasploit-framework/embedded/framework/lib/msf/core/payload_generator.rb:422:in 'Msf::PayloadGenerator#generate_payload'
+/opt/metasploit-framework/bin/../embedded/framework/msfvenom:477:in '<main>'
+[01/21/2026 08:42:43] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/21/2026 08:42:43] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/21/2026 08:42:43] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/21/2026 08:42:43] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/21/2026 08:42:43] [e(0)] core: NetworkInterface::Error Unable to retrieve adapter info via getifaddrs
+[01/21/2026 08:46:47] [e(0)] core: Failed to connect to the database: No database YAML file
+[01/21/2026 09:04:02] [e(0)] core: Failed to connect to the database: No database YAML file
+[01/21/2026 09:45:32] [e(0)] core: Failed to connect to the database: No database YAML file

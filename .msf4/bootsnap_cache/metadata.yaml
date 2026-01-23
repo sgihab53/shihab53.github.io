@@ -1,0 +1,8 @@
+---
+metasploit_framework_version: 6.4.110
+ruby_description: ruby 3.4.4 (2025-05-14 revision a38531fd3f) +PRISM [aarch64-linux]
+bundler_lockfile_hash: 9c712f7c8873e9b1b341a360985d220f
+bootsnap_config:
+  load_path_cache: true
+  compile_cache_iseq: false
+  compile_cache_yaml: false
